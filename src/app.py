@@ -19,7 +19,7 @@ current_dir = Path(__file__).parent
 app.mount("/static", StaticFiles(directory=os.path.join(Path(__file__).parent,
           "static")), name="static")
 
-# In-memory activity database
+# In-memory activity database for Mergington High School
 activities = {
     "Chess Club": {
         "description": "Learn strategies and compete in chess tournaments",
